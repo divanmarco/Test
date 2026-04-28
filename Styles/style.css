@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+}
+
+a {
+  color: black;
+  font-family: "Manrope", sans-serif;
+  text-decoration: none;
+  display: inline-block;
+
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+em {
+  color: #A5B4FC;
+  font-size: normal;
+}
+
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 3.5em;
+  color: #A5B4FC;
+}
+
+
+p,
+li {
+  font-family: "Manrope", sans-serif;
+  font-size: 1.1em;
+  color: #F9F8FF;
+}
+
+body {
+  background-color: #1f2039;
+  font-family: "Manrope", sans-serif;
+  font-size: 1em;
+}
+
+header,
+footer {
+  background-color: white;
+  padding: 20px 50px;
+}
+
+h2 {
+  color: #F9F8FF;
+}
+
+
+
+section {
+  padding: 100px;
+}
+
+nav a {
+  margin-left: 30px;
+  display: block;
+}
+
+
+nav div {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ig-twitter img {
+  margin-left: 40px;
+  display: block;
+} 
+
+
+footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+footer div {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.lien-a-propos {
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+
+.titre2 {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.image-logo {
+  display: flex;
+  justify-content: flex-start;
+  width: 50px;
+  height: 50px;
+}

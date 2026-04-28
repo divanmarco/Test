@@ -1,0 +1,185 @@
+.accueil-photos {
+  background-color: white;
+  padding: 80px;
+}
+
+.accueil-photos h2 {
+  color: #242424;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.accueil-photos div {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.accueil-introduction {
+  display: flex;
+  flex-direction: row;
+  width: 60%;
+  align-items: flex-start;
+  margin: auto;
+  padding: 100px;
+}
+
+.accueil-introduction h1 {
+  margin-bottom: 15px;
+}
+
+.accueil-introduction p {
+  margin-bottom: 30px;
+}
+
+.accueil-introduction div {
+  padding-right: 80px;
+}
+
+
+.image-robbie-lens {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 50px;
+  margin-bottom: 10px;
+  position: absolute;
+  top: 150px;
+  right: 5px;
+  width: 400px;
+  height: 400px;
+}
+
+.cta {
+  display: inline-block;
+  margin-top: 50px;
+  background: linear-gradient(#8e86b5, #acaeed);
+  color: white;
+  border-radius: 50px;
+  padding: 20px 80px;
+  font-size: 1em;
+  border: none;
+
+}
+
+.cta:hover {
+  background: linear-gradient(#696484, #8788BA);
+  text-decoration: none;
+}
+
+.block {
+  display: flex;
+  justify-content: center;
+}
+
+.portofolio {
+  display: inline-block;
+  margin-top: 50px;
+  background: linear-gradient(#8e86b5, #acaeed);
+  color: white;
+  border-radius: 50px;
+  padding: 20px 30px;
+}
+
+.section-contact {
+  background: #1f2039;
+  display: flex;
+  justify-content: center;
+}
+
+.section-contact h2 {
+  color: #a5b4fc;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+button {
+  display: inline-block;
+  margin-top: 50px;
+  background: linear-gradient(#8e86b5, #acaeed);
+  color: white;
+  border-radius: 50px;
+  padding: 20px 80px;
+  font-size: 1em;
+  border: none;
+}
+
+button:hover {
+  background: linear-gradient(#696484, #8788BA);
+  text-decoration: none;
+}
+
+textarea {
+  width: 660px;
+  height: 150px;
+}
+
+fieldset.F1 {
+  border: none;
+  gap: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+fieldset.F2 {
+  border: none;
+  gap: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+label {
+  color: #F9F8FF;
+  font-size: 1.5em;
+  display: block;
+  margin-bottom: 20px;
+}
+
+legend {
+  color: #F9F8FF;
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  margin: auto;
+  color: white;
+  justify-content: flex-start;
+}
+
+input,
+textarea {
+  padding: 15px;
+  border-radius: 3px;
+  border: none;
+}
+
+.form-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+@media screen and (max-width: 1280px)
+{
+  .accueil-introduction {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .accueil-introduction div {
+    padding-right: 0;
+  }
+
+  .image-robbie-lens {
+    position: static;
+    margin: 20px auto;
+  }
+  
+}
